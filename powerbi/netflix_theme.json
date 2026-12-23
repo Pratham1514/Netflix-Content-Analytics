@@ -1,0 +1,65 @@
+{
+  "name": "Netflix Dark Cinematic",
+  "dataColors": [
+    "#E50914",
+    "#38BDF8",
+    "#F59E0B",
+    "#22C55E",
+    "#A855F7",
+    "#EC4899",
+    "#64748B",
+    "#F97316"
+  ],
+  "background": "#0B0B0F",
+  "foreground": "#F4F4F6",
+  "tableAccent": "#E50914",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#14141A" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#262632" } },
+            "radius": 10
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#F4F4F6" } },
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 12
+          }
+        ],
+        "categoryAxis": [
+          {
+            "labelColor": { "solid": { "color": "#9CA3AF" } },
+            "gridlineColor": { "solid": { "color": "#262632" } }
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": { "solid": { "color": "#9CA3AF" } },
+            "gridlineColor": { "solid": { "color": "#262632" } }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#0B0B0F" } },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

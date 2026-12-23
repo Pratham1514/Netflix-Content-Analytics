@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@layer base {
+  html, body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: #09090d;
+    color: #f4f4f6;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.glass-card {
+  background: linear-gradient(180deg, rgba(22, 22, 30, 0.92) 0%, rgba(16, 16, 22, 0.96) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.075);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+.glass-card:hover {
+  border-color: rgba(255, 255, 255, 0.13);
+}
+
+.ambient-glow {
+  background: radial-gradient(60% 45% at 50% 0%, rgba(229, 9, 20, 0.16) 0%, rgba(229, 9, 20, 0.04) 45%, rgba(9, 9, 13, 0) 100%);
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0d13;
+}
+::-webkit-scrollbar-thumb {
+  background: #272733;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f52;
+}
+
+/* Recharts dark tooltip smoothness */
+.recharts-tooltip-wrapper {
+  outline: none;
+}
